@@ -16,6 +16,19 @@ model Inventory {
 }
 ```
 
+### Parameterized insert
+
+Create an inventory record through the Prisma ORM. The ORM safely passes the values to the database:
+
+```ts
+await prisma.orm.public.Inventory.create({
+  name: "mouse",
+  quantity: 10,
+});
+```
+
+The ORM generates the ID and timestamp according to the model configuration.
+
 [View the demo app](https://inventory-app-one-flame.vercel.app/)
 
 Follow the repository instructions below to set up and run the application.
