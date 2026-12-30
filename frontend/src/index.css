@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "react-toastify/dist/ReactToastify.css";
+
+.Toastify__toast--success {
+  color: #15803d;
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+.Toastify__toast--success .Toastify__toast-icon {
+  color: #15803d;
+}
+
+.Toastify__toast--error {
+  color: #b91c1c;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.Toastify__toast--error .Toastify__toast-icon {
+  color: #b91c1c;
+}
