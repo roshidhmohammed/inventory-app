@@ -1,5 +1,23 @@
 # Inventory App
 
+## Inventory table
+
+```prisma
+model Inventory {
+  id        Uuid      @id @onCreate(uuid())
+  name      Varchar(255)
+  quantity  Int
+  createdAt DateTime @default(now())
+
+  @@check(expression: sql`char_length(trim(name)) > 0`, name: "inventory_name_not_blank")
+  @@check(expression: sql`quantity > 0`, name: "inventory_quantity_positive")
+  @@unique([name], map: "inventory_name_unique")
+  @@map("inventory")
+}
+```
+
+[View the demo app](https://inventory-app-one-flame.vercel.app/)
+
 Follow the repository instructions below to set up and run the application.
 
 1. **Set up and run the frontend**
