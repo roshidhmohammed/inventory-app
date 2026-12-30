@@ -7,13 +7,13 @@
 
 ## Technologies
 
-- React and TypeScript
-- Vite
-- Tailwind CSS
-- React Router
-- React Hook Form and Zod
-- Axios
-- React Toastify
+- React and TypeScript - Frontend Framework
+- Vite - Build Tool
+- Tailwind CSS - CSS Framework
+- React Router - Navigation for single page application.
+- React Hook Form and Zod - Client Side Validation
+- Axios - For API request
+- React Toastify - Success or Failed Message Alert Box or Toaster
 
 ## Set up and run locally
 
