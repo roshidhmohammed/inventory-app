@@ -9,7 +9,13 @@ export function createApp() {
   const app = express();
 
   app.disable("x-powered-by");
-  app.use(cors({ origin: env.frontendOrigin }));
+  app.use(
+    cors({
+      origin: (origin, callback) => {
+        callback(null, origin === undefined || env.frontendOrigins.includes(origin));
+      },
+    }),
+  );
   app.use(express.json());
   app.use(express.urlencoded({ extended: false }));
   app.use("/api", apiRouter);

@@ -5,6 +5,16 @@
 - Node.js version greater than 24
 - npm version greater than 11
 
+## Technologies
+
+- React and TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- React Hook Form and Zod
+- Axios
+- React Toastify
+
 ## Set up and run locally
 
 1. Clone or download the GitHub repository and open a terminal in the `frontend` directory.
